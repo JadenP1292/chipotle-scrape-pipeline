@@ -1,7 +1,7 @@
 # News Releases
 
 Source: https://ir.chipotle.com/news-releases
-Date scraped: 2026-11-23
+Date scraped: 2026-11-30
 
 ---
 
