@@ -1,7 +1,7 @@
 # Chipotle IR
 
 Source: https://ir.chipotle.com/
-Date scraped: 2026-12-21
+Date scraped: 2026-12-28
 
 ---
 
@@ -39,9 +39,9 @@ COMPARABLE RESTAURANT SALES INCREASE 2.1% AS CHIPOTLE DELIVERS A THIRD CONSECUTI
 
 NYSECMG
 
-$35.73
+$37.17
 
-$1.14
+$0.13
 
 Currency in USD.
 
